@@ -1,0 +1,13 @@
+{
+  "issue_date": "2026-01-15",
+  "settlement_date": "2026-04-15",
+  "maturity_date": "2027-01-15",
+  "face_value": 100,
+  "annual_coupon_rate": 0.06,
+  "payments_per_year": 2,
+  "day_count_convention": "ACT/ACT ISDA",
+  "curve": {
+    "dates": ["2026-01-15", "2026-07-15", "2027-01-15"],
+    "discount_factors": [1.0, 0.97, 0.94]
+  }
+}
